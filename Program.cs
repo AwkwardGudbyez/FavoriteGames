@@ -49,4 +49,8 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
 
+app.MapGet("/api/games/count", async (GameContext db) =>
+{
+    return new { count = await db.Games.CountAsync() };
+}).AllowAnonymous();
 app.Run();
