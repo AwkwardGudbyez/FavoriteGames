@@ -13,6 +13,30 @@
     <a asp-controller="Games" asp-action="Create" class="btn btn-primary mb-4">
         ➕ Add a Game
     </a>
+
+    <form id="quick-add" class="row g-2 mb-2">
+        <div class="col-md-3">
+            <input name="name" class="form-control" placeholder="Name" />
+        </div>
+        <div class="col-md-2">
+            <input name="genre" class="form-control" placeholder="Genre" />
+        </div>
+        <div class="col-md-2">
+            <input name="developer" class="form-control" placeholder="Developer" />
+        </div>
+        <div class="col-md-2">
+            <input name="yearReleased" type="number" class="form-control" placeholder="Year" />
+        </div>
+        <div class="col-md-1">
+            <input name="rating" type="number" class="form-control" placeholder="Rating" />
+        </div>
+        <div class="col-md-2">
+            <button class="btn btn-outline-primary w-100">Add it</button>
+        </div>
+    </form>
+
+    <ul id="quick-add-errors" class="text-danger small"></ul>
+    <ul id="added" class="small mb-4"></ul>
 }
 
 @if (!Model.Any())
