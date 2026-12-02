@@ -92,6 +92,16 @@ The application includes a browser-based API tester for sending HTTP requests an
 
 https://favorite-games-ah6153.azurewebsites.net/api-tester.html
 
+## Interactive Game Collection
+
+The game collection page uses JavaScript and the REST API to perform actions without reloading the page.
+
+- **Show Reviews:** Displays a game's reviews directly on its card.
+- **Add it:** Allows GameAdmin users to create games using the quick-add form.
+- **Remove:** Allows GameAdmin users to delete games directly from the collection page.
+
+These features use the Fetch API to send GET, POST, and DELETE requests.
+
 ## Running Locally
 
 1. Clone the GitHub repository.
