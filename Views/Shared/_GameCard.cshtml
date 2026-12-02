@@ -37,6 +37,13 @@
             Show Reviews
         </button>
 
+        @if (User.IsInRole("GameAdmin"))
+        {
+            <button type="button" class="btn btn-link text-danger remove">
+                Remove
+            </button>
+        }
+
         <ul class="related list-unstyled small"></ul>
 
     </div>
